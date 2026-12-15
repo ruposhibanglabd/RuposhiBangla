@@ -1,0 +1,245 @@
+{
+  "project": "রূপসী বাংলা — মহান বিজয় দিবস ২০২৬",
+  "occasion": "মহান বিজয় দিবস (১৬ ডিসেম্বর ২০২৬) — বিজয়ের ৫৫ বছর",
+  "tribute": "শহীদ শরিফ ওসমান হাদি (শহাদাত: ১৮ ডিসেম্বর ২০২৫)",
+  "ratio": "1:1",
+  "sizes": {
+    "primary": "1080x1080",
+    "source": "1024x1024 (AI-illustrated master, upsampled)",
+    "png": "lossless",
+    "jpg": "quality 92"
+  },
+  "note": "Illustration and Bengali lettering generated with AI (gpt-image / image model), then upsampled and exported here; no hand-placed text.",
+  "posters": [
+    {
+      "no": "০১",
+      "slug": "01-shonar-alo",
+      "name": "বিজয়ের ভোর",
+      "nameEn": "Golden Dawn",
+      "desc": "পতাকার লাল সূর্য horizon-এ উদিত, স্মৃতিসৌধের সাত ফলক মাঝখানে, আর সোনালি আলোয় পেছন থেকে আলোকিত হয়ে ওসমান হাদি।",
+      "uses": [
+        "হাদি",
+        "পতাকা",
+        "স্মৃতিসৌধ",
+        "সূর্য"
+      ],
+      "palette": [
+        "#0B3B2C",
+        "#145C45",
+        "#E8B24C",
+        "#E8253B",
+        "#F6E7C6"
+      ],
+      "png": "posters/01-shonar-alo-1080.png",
+      "jpg": "posters/01-shonar-alo-1080.jpg",
+      "src": "assets/ai/01-shonar-alo.png"
+    },
+    {
+      "no": "০২",
+      "slug": "02-lino-woodcut",
+      "name": "জয় বাংলা: কাঠখোদাই",
+      "nameEn": "Linocut “Joy Bangla”",
+      "desc": "হাতে খোদাই করা কাঠের ব্লকের মতো শক্ত রেখা ও সীমিত ৪ রঙে হাদির প্রতিকৃতি (আঙুল তুলে), মাথার পেছনে লাল সূর্য আর উপরে ঝোলানো পতাকা।",
+      "uses": [
+        "হাদি",
+        "পতাকা",
+        "স্মৃতিসৌধ",
+        "কাঠখোদাই"
+      ],
+      "palette": [
+        "#F1E6CE",
+        "#0E2A1F",
+        "#006A4E",
+        "#E8344A",
+        "#F0AE3C"
+      ],
+      "png": "posters/02-lino-woodcut-1080.png",
+      "jpg": "posters/02-lino-woodcut-1080.jpg",
+      "src": "assets/ai/02-lino-woodcut.png"
+    },
+    {
+      "no": "০৩",
+      "slug": "03-55-bochhor",
+      "name": "৫৫ বছরের বিজয়",
+      "nameEn": "55 — Years of Victory",
+      "desc": "বিশাল “৫৫” ফিতের মতো সবুজ অঙ্কের ভেতর পতাকার লাল বৃত্ত, নিচে স্মৃতিসৌধের সাত ফলক আর সামনে আঙুল-তোলা হাদির সিলুয়েট।",
+      "uses": [
+        "৫৫",
+        "হাদি",
+        "পতাকা",
+        "স্মৃতিসৌধ"
+      ],
+      "palette": [
+        "#F3EAD5",
+        "#006A4E",
+        "#F42A41",
+        "#0A4A36",
+        "#E8B24C"
+      ],
+      "png": "posters/03-55-bochhor-1080.png",
+      "jpg": "posters/03-55-bochhor-1080.jpg",
+      "src": "assets/ai/03-55-bochhor.png"
+    },
+    {
+      "no": "০৪",
+      "slug": "04-papercut",
+      "name": "বিজয়ের ৫৫ বছর: কাগজ-কাট",
+      "nameEn": "Paper-cut Diorama",
+      "desc": "স্তরে স্তরে কাগজ কাটার ডায়োরামায় স্মৃতিসৌধ, সোনালি সূর্য, পতাকা-ফিতা ও শাপলার পুকুর; মাঝখানে কাগজে কাটা হাদি।",
+      "uses": [
+        "হাদি",
+        "স্মৃতিসৌধ",
+        "পতাকা",
+        "শাপলা"
+      ],
+      "palette": [
+        "#F8EFD9",
+        "#0A3B2C",
+        "#1C7A55",
+        "#F0AE3C",
+        "#E8344A"
+      ],
+      "png": "posters/04-papercut-1080.png",
+      "jpg": "posters/04-papercut-1080.jpg",
+      "src": "assets/ai/04-papercut.png"
+    },
+    {
+      "no": "০৫",
+      "slug": "05-shroddha",
+      "name": "শ্রদ্ধা",
+      "nameEn": "Cinematic Tribute",
+      "desc": "সিনেমা পোস্টারের নাটকীয় আলোয় হাদির প্রতিকৃতি, মাথার পেছনে সোনালি মণ্ডল ও স্মৃতিসৌধের রেখা, দুই কোণে ওড়ানো পতাকা, নিচে বিশাল “শ্রদ্ধা”।",
+      "uses": [
+        "হাদি",
+        "পতাকা",
+        "স্মৃতিসৌধ",
+        "সোনালি"
+      ],
+      "palette": [
+        "#04140F",
+        "#0B3D2E",
+        "#E8B24C",
+        "#E8203A",
+        "#F6EFDF"
+      ],
+      "png": "posters/05-shroddha-1080.png",
+      "jpg": "posters/05-shroddha-1080.jpg",
+      "src": "assets/ai/05-shroddha.png"
+    },
+    {
+      "no": "০৬",
+      "slug": "06-bijoyer-potaka",
+      "name": "বিজয়ের পতাকা",
+      "nameEn": "Ocean of Flags",
+      "desc": "ঢেউখেলানো সবুজের সমুদ্র, তার বুকে বিশাল লাল সূর্যবৃত্তের সামনে ক্রিম সিলুয়েটে আঙুল-তোলা হাদি; দুই পাশে স্মৃতিসৌধের সাত ফলক।",
+      "uses": [
+        "পতাকা",
+        "হাদি",
+        "স্মৃতিসৌধ",
+        "লাল সূর্য"
+      ],
+      "palette": [
+        "#006A4E",
+        "#073B2B",
+        "#F42A41",
+        "#F6EFDF",
+        "#E8B24C"
+      ],
+      "png": "posters/06-bijoyer-potaka-1080.png",
+      "jpg": "posters/06-bijoyer-potaka-1080.jpg",
+      "src": "assets/ai/06-bijoyer-potaka.png"
+    },
+    {
+      "no": "০৭",
+      "slug": "07-smorok-stamp",
+      "name": "স্মারক ডাকটিকিট",
+      "nameEn": "Memorial Stamp",
+      "desc": "খামের কাগজে পারফোরেটেড ডাকটিকিটে হাদির এনগ্রেভিং প্রতিকৃতি, পেছনে পতাকা, “৫৫” মূল্য আর “শহীদ ওসমান হাদি” ডাক-ছাপ ও “শ্রদ্ধাঞ্জলি”।",
+      "uses": [
+        "হাদি",
+        "পতাকা",
+        "স্মৃতিসৌধ",
+        "ডাকটিকিট"
+      ],
+      "palette": [
+        "#F3EAD5",
+        "#0E2A1F",
+        "#006A4E",
+        "#E8344A",
+        "#C99A3C"
+      ],
+      "png": "posters/07-smorok-stamp-1080.png",
+      "jpg": "posters/07-smorok-stamp-1080.jpg",
+      "src": "assets/ai/07-smorok-stamp.png"
+    },
+    {
+      "no": "০৮",
+      "slug": "08-tarunye-alo",
+      "name": "তারুণ্যের আলো",
+      "nameEn": "Neon of Youth",
+      "desc": "রাতের তারার নিচে নিয়ন রেখায় স্মৃতিসৌধ, নিয়ন পতাকা, চাঁদ ও তারুণ্যের আলোয় জ্বলজ্বল করা হাদির নিয়ন প্রতিকৃতি।",
+      "uses": [
+        "হাদি",
+        "পতাকা",
+        "স্মৃতিসৌধ",
+        "নিয়ন"
+      ],
+      "palette": [
+        "#04100C",
+        "#28F0A8",
+        "#FF3B55",
+        "#FFD166",
+        "#F6EFDF"
+      ],
+      "png": "posters/08-tarunye-alo-1080.png",
+      "jpg": "posters/08-tarunye-alo-1080.jpg",
+      "src": "assets/ai/08-tarunye-neon.png"
+    },
+    {
+      "no": "০৯",
+      "slug": "09-bijoy-geometric",
+      "name": "বিজয়: জ্যামিতিক",
+      "nameEn": "Geometric ’71–’26",
+      "desc": "সুইস/বাউহাউস ঘরানার ফ্ল্যাট জ্যামিতি: বিশাল লাল সূর্যবৃত্ত, সাত সবুজ ত্রিভুজ, উপরে-ডানে পতাকার বৃত্তাকার ফিতা ও বড় “বিজয়” টাইপোগ্রাফি; নিচে ফ্ল্যাট শেপে হাদি।",
+      "uses": [
+        "বিজয়",
+        "স্মৃতিসৌধ",
+        "পতাকা",
+        "হাদি"
+      ],
+      "palette": [
+        "#F6EFDF",
+        "#006A4E",
+        "#073B2B",
+        "#F42A41",
+        "#F0AE3C"
+      ],
+      "png": "posters/09-bijoy-geometric-1080.png",
+      "jpg": "posters/09-bijoy-geometric-1080.jpg",
+      "src": "assets/ai/09-ek-kotha.png"
+    },
+    {
+      "no": "১০",
+      "slug": "10-ek-ushat-alo",
+      "name": "এক উষ্ণ আলো",
+      "nameEn": "One Warm Light",
+      "desc": "গৌচে রং-এ ভোরের আকাশ: horizon-এ পতাকার লাল সূর্য ও স্মৃতিসৌধ, বাঁ-পাশে পতাকা হাতে পিঠ ফিরিয়ে দাঁড়ানো হাদি—এক উষ্ণ আলোর দিকে।",
+      "uses": [
+        "হাদি",
+        "পতাকা",
+        "স্মৃতিসৌধ",
+        "সূর্য"
+      ],
+      "palette": [
+        "#0B3B34",
+        "#145C4E",
+        "#F2B84B",
+        "#F7D9A0",
+        "#E8253B"
+      ],
+      "png": "posters/10-ek-ushat-alo-1080.png",
+      "jpg": "posters/10-ek-ushat-alo-1080.jpg",
+      "src": "assets/ai/10-ek-ushat-alu.png"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>সৃজনশূভ — মহান বিজয় দিবস ২০২৬ | ১০টি থিম (১:১)</title>
+<meta name="description" content="মহান বিজয় দিবস ২০২৬ উপলক্ষে শহীদ শরিফ ওসমান হাদি ও বাংলাদেশের পতাকাকে মিলিয়ে ১০টি স্টাইলে ইলাস্ট্রেটেড পোস্টার কালেকশন — রূপসী বাংলা।" />
+<link rel="preload" as="image" href="../posters/01-shonar-alo-1080.jpg" />
+<style>
+@font-face{font-family:"Hind Siliguri";src:url("fonts/HindSiliguri-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url("fonts/HindSiliguri-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url("fonts/HindSiliguri-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Atma";src:url("fonts/Atma-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Bebas Neue";src:url("fonts/BebasNeue-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+:root{
+  --green:#006A4E; --green-deep:#04241B; --green-night:#050F0C; --red:#F42A41; --cream:#F6EFDF;
+  --gold:#D9A441; --gold-light:#F5E2A8; --muted:#9ED3BD; --ink:#0B1F1A;
+  --card:#0C1F19; --line:rgba(246,239,223,.14);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--green-night); color:var(--cream);
+  font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+  font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block}
+a{color:inherit}
+.wrap{max-width:1240px; margin:0 auto; padding:0 24px}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky; top:0; z-index:50; backdrop-filter:blur(12px);
+  background:rgba(5,15,12,.82); border-bottom:1px solid var(--line);
+}
+.topbar .wrap{display:flex; align-items:center; gap:18px; height:64px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:700; font-size:19px}
+.brand .dot{width:16px; height:16px; border-radius:50%; background:var(--red); box-shadow:0 0 0 4px rgba(244,42,65,.18)}
+.topbar nav{margin-inline-start:auto; display:flex; gap:20px; font-size:15px; color:var(--muted); font-weight:600}
+.topbar nav a{text-decoration:none; padding:6px 0; border-bottom:2px solid transparent}
+.topbar nav a:hover{color:var(--cream); border-color:var(--red)}
+
+/* ---------- hero ---------- */
+.hero{position:relative; overflow:hidden; padding:64px 0 44px}
+.hero::before{
+  content:""; position:absolute; inset:0;
+  background:
+    radial-gradient(720px 420px at 82% 18%, rgba(0,106,78,.55), transparent 62%),
+    radial-gradient(560px 380px at 8% 86%, rgba(244,42,65,.18), transparent 60%),
+    linear-gradient(180deg, #041A14 0%, #050F0C 100%);
+}
+.hero::after{
+  content:""; position:absolute; inset:0; opacity:.06; pointer-events:none;
+  background-image:radial-gradient(#F6EFDF 1px, transparent 1.4px);
+  background-size:26px 26px;
+}
+.hero .wrap{position:relative; z-index:1; display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center}
+.kicker{display:inline-flex; align-items:center; gap:10px; padding:8px 16px; border-radius:999px;
+  background:rgba(244,42,65,.14); border:1px solid rgba(244,42,65,.45); color:#FFC6CD; font-weight:600; font-size:14px; letter-spacing:.02em}
+.kicker i{width:9px; height:9px; border-radius:50%; background:var(--red); display:inline-block}
+.hero h1{font-family:"Atma",cursive; font-size:clamp(44px, 6.4vw, 86px); line-height:1.08; margin:18px 0 8px; color:var(--gold-light); font-weight:700}
+.hero h1 em{font-style:normal; color:var(--red)}
+.hero .sub{font-size:clamp(17px, 2.1vw, 23px); color:var(--muted); font-weight:600; margin:0 0 22px}
+.hero .lede{max-width:56ch; color:rgba(246,239,223,.82); font-size:17px}
+.badges{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px}
+.badge{display:inline-flex; align-items:center; gap:8px; padding:8px 14px; border-radius:10px; font-size:14px; font-weight:600;
+  background:rgba(0,106,78,.35); border:1px solid rgba(158,211,189,.35); color:var(--cream)}
+.badge b{color:var(--gold-light); font-weight:700}
+.hero-art{position:relative}
+.hero-art .stack{display:grid; grid-template-columns:1fr 1fr; gap:14px; transform:rotate(-2deg)}
+.hero-art .stack img{border-radius:14px; box-shadow:0 18px 50px rgba(0,0,0,.55); border:1px solid rgba(246,239,223,.14); transition:transform .35s ease}
+.hero-art .stack img:nth-child(1){transform:rotate(-3deg) translateY(10px)}
+.hero-art .stack img:nth-child(2){transform:rotate(2.5deg) translateY(-8px)}
+.hero-art .stack img:nth-child(3){transform:rotate(1.5deg) translateY(-4px)}
+.hero-art .stack img:nth-child(4){transform:rotate(-2deg) translateY(6px)}
+.hero-art .stack img:hover{transform:scale(1.04) rotate(0)}
+.tribute-strip{
+  margin-top:44px; display:flex; flex-wrap:wrap; align-items:center; gap:14px 26px;
+  padding:18px 22px; border-radius:16px; background:linear-gradient(90deg, rgba(4,36,27,.95), rgba(0,106,78,.45));
+  border:1px solid var(--line);
+}
+.tribute-strip .bar{width:6px; height:44px; border-radius:3px; background:var(--red)}
+.tribute-strip small{display:block; color:var(--gold); font-weight:600; letter-spacing:.06em}
+.tribute-strip strong{font-family:"Atma"; font-size:26px; font-weight:700; letter-spacing:.01em}
+.tribute-strip p{margin:0; color:var(--muted); font-size:15px}
+.tribute-strip .q{margin-inline-start:auto; max-width:46ch; font-size:15px; color:rgba(246,239,223,.85); font-style:italic; border-inline-start:2px solid var(--gold); padding-inline-start:14px}
+
+/* ---------- sections ---------- */
+section{padding:56px 0}
+.sec-head{display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:26px; flex-wrap:wrap}
+.sec-head h2{font-family:"Atma"; font-size:clamp(28px, 4vw, 42px); margin:0; color:var(--cream); font-weight:700}
+.sec-head h2 span{color:var(--gold)}
+.sec-head p{margin:0; color:var(--muted); max-width:56ch}
+
+/* ---------- gallery ---------- */
+.grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:22px}
+.card{
+  position:relative; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden;
+  display:flex; flex-direction:column; transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-5px); border-color:rgba(217,164,65,.55); box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.shot{position:relative; display:block; aspect-ratio:1/1; background:#000}
+.shot img{width:100%; height:100%; object-fit:cover}
+.shot .no{
+  position:absolute; inset-inline-start:12px; top:12px; z-index:2; padding:4px 10px; border-radius:8px;
+  background:rgba(5,15,12,.78); border:1px solid rgba(246,239,223,.25); font-weight:700; font-size:14px; color:var(--gold-light);
+}
+.shot .zoom{
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center; opacity:0; transition:opacity .25s ease;
+  background:radial-gradient(circle at 50% 50%, rgba(5,15,12,.25), rgba(5,15,12,.62));
+}
+.card:hover .zoom{opacity:1}
+.zoom span{padding:10px 18px; border-radius:999px; background:var(--cream); color:var(--ink); font-weight:700; font-size:14px}
+.card-body{padding:16px 18px 18px; display:flex; flex-direction:column; gap:8px; flex:1}
+.card-body h3{margin:0; font-size:21px; font-weight:700; line-height:1.3}
+.card-body .en{font-family:"Bebas Neue",sans-serif; letter-spacing:.14em; font-size:15px; color:var(--gold); font-weight:400; margin-top:-4px}
+.card-body p{margin:0; font-size:14.5px; color:rgba(246,239,223,.78); flex:1}
+.chips{display:flex; flex-wrap:wrap; gap:6px; margin-top:4px}
+.chip{font-size:12px; font-weight:600; padding:3px 9px; border-radius:999px; background:rgba(0,106,78,.4); border:1px solid rgba(158,211,189,.3); color:var(--muted)}
+.palette{display:flex; gap:6px; margin-top:6px}
+.palette i{width:16px; height:16px; border-radius:4px; border:1px solid rgba(255,255,255,.25)}
+.dl{display:flex; gap:8px; margin-top:10px}
+.dl a{
+  flex:1; text-align:center; text-decoration:none; font-weight:700; font-size:13.5px; padding:9px 8px; border-radius:10px;
+  background:rgba(246,239,223,.08); border:1px solid var(--line); color:var(--cream);
+}
+.dl a:hover{background:var(--cream); color:var(--ink); border-color:var(--cream)}
+.dl a.primary{background:var(--red); border-color:var(--red); color:#fff}
+.dl a.primary:hover{background:#ff465c}
+
+/* ---------- contact strip ---------- */
+.contact{display:grid; grid-template-columns:1.4fr .6fr; gap:22px; align-items:stretch}
+.contact .sheet{border-radius:18px; overflow:hidden; border:1px solid var(--line); background:#000}
+.contact .note{padding:24px; border-radius:18px; border:1px solid var(--line); background:linear-gradient(180deg, rgba(0,106,78,.25), rgba(4,36,27,.6))}
+.contact .note h3{margin:0 0 8px; font-family:"Atma"; font-size:26px}
+.contact .note ul{margin:10px 0 0; padding-inline-start:20px; color:rgba(246,239,223,.82); font-size:15px}
+.contact .note li{margin-bottom:6px}
+.contact .note a{color:var(--gold-light); font-weight:700}
+
+/* ---------- palette & type ---------- */
+.meta-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+.panel{border:1px solid var(--line); border-radius:18px; padding:22px; background:var(--card)}
+.panel h3{margin:0 0 12px; font-size:19px}
+.swatches{display:grid; grid-template-columns:repeat(4,1fr); gap:10px}
+.sw{border-radius:12px; height:76px; border:1px solid rgba(255,255,255,.18); display:flex; align-items:flex-end; padding:6px 8px; font-size:11px; font-family:"Bebas Neue"; letter-spacing:.08em}
+.type-row{display:flex; flex-direction:column; gap:12px}
+.type-row .t1{font-family:"Atma"; font-size:38px; color:var(--gold-light); line-height:1.1}
+.type-row .t2{font-family:"Hind Siliguri"; font-weight:700; font-size:24px}
+.type-row .t3{font-family:"Bebas Neue"; font-size:28px; letter-spacing:.16em; color:var(--muted)}
+.type-row small{color:var(--muted); font-size:13px}
+
+/* ---------- ideation / sources ---------- */
+.notes{display:grid; grid-template-columns:repeat(2,1fr); gap:22px}
+.notes .panel p{margin:0 0 10px; color:rgba(246,239,223,.82); font-size:15px}
+.notes .panel ul{margin:0; padding-inline-start:20px; color:rgba(246,239,223,.82); font-size:15px}
+.notes .panel li{margin-bottom:8px}
+.notes code{font-family:ui-monospace,Menlo,monospace; font-size:13px; background:rgba(246,239,223,.08); padding:1px 6px; border-radius:6px}
+
+footer{border-top:1px solid var(--line); padding:34px 0 44px; color:var(--muted); font-size:14px}
+footer .wrap{display:flex; flex-wrap:wrap; gap:14px 30px; align-items:center; justify-content:space-between}
+footer strong{color:var(--cream)}
+
+/* ---------- lightbox ---------- */
+.lightbox{position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:24px;
+  background:rgba(2,8,6,.92); backdrop-filter:blur(6px)}
+.lightbox.open{display:flex}
+.lightbox figure{margin:0; display:flex; flex-direction:column; align-items:center; gap:14px; max-height:100%}
+.lightbox img{max-height:78vh; width:auto; border-radius:14px; box-shadow:0 30px 80px rgba(0,0,0,.7); border:1px solid rgba(246,239,223,.18)}
+.lightbox figcaption{display:flex; gap:12px; align-items:center; flex-wrap:wrap; justify-content:center; font-weight:600}
+.lightbox figcaption a{text-decoration:none; padding:8px 16px; border-radius:10px; background:rgba(246,239,223,.1); border:1px solid var(--line)}
+.lightbox figcaption a:hover{background:var(--cream); color:var(--ink)}
+.lb-btn{position:absolute; top:18px; width:46px; height:46px; border-radius:50%; border:1px solid var(--line);
+  background:rgba(5,15,12,.7); color:var(--cream); font-size:22px; cursor:pointer; display:flex; align-items:center; justify-content:center}
+.lb-btn:hover{background:var(--cream); color:var(--ink)}
+.lb-close{inset-inline-end:18px}
+.lb-prev{inset-inline-start:18px; top:50%; transform:translateY(-50%)}
+.lb-next{inset-inline-end:18px; top:50%; transform:translateY(-50%)}
+.lb-count{position:absolute; bottom:18px; left:50%; transform:translateX(-50%); font-size:13px; color:var(--muted); letter-spacing:.08em}
+
+@media (max-width: 980px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-art{order:-1; max-width:560px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .contact{grid-template-columns:1fr}
+  .meta-grid{grid-template-columns:1fr}
+  .notes{grid-template-columns:1fr}
+}
+@media (max-width: 620px){
+  .topbar nav{display:none}
+  .grid{grid-template-columns:1fr}
+  section{padding:40px 0}
+  .tribute-strip .q{margin-inline-start:0}
+}
+@media (prefers-reduced-motion: reduce){ *{transition:none !important} }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span>রূপসী বাংলা</div>
+    <nav>
+      <a href="#themes">১০টি থিম</a>
+      <a href="#tribute">শ্রদ্ধা</a>
+      <a href="#palette">প্যালেট ও টাইপ</a>
+      <a href="#how">যেভাবে বানানো</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker"><i></i>মহান বিজয় দিবস · ১৬ ডিসেম্বর ২০২৬ · বিজয়ের ৫৫ বছর</span>
+      <h1>সৃজনশূভ —<br><em>বিজয়ের ১০ রূপ</em></h1>
+      <p class="sub">শহীদ শরিফ ওসমান হাদি · বাংলাদেশের পতাকা · জাতীয় স্মৃতিসৌধ — তিন উপাদান একসঙ্গে</p>
+      <p class="lede">
+        ১৯৭১-এর বিজয়, ২০২৪-এর জুলাই আর ২০২৫-এর ডিসেম্বরে হারানো একটি কণ্ঠ — সব মিলিয়ে একগুচ্ছ ইলাস্ট্রেটেড পোস্টার। দশটি আলাদা শিল্পরীতিতে, ১:১ স্কয়ারে: চূড়ান্ত ছবি ও বাংলা লেখা — দুটোই AI ইমেজ মডেল দিয়ে আঁকা, কোডে কোনো লেখা বসানো হয়নি। প্রতিটি ১০৮০×১০৮০ PNG ও JPG-এ, সঙ্গেই প্রেজেন্টেশন ও কনট্যাক্ট শিট।
+      </p>
+      <div class="badges">
+        <span class="badge"><b>১০</b> স্টাইল</span>
+        <span class="badge"><b>১:১ · ১০৮০×১০৮০</b> PNG + JPG</span>
+        <span class="badge"><b>PPTX</b> প্রেজেন্টেশন ফাইল</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="stack">
+        <img src="../posters/01-shonar-alo-1080.jpg" alt="বিজয়ের ভোর — মহান বিজয় দিবস পোস্টার" />
+        <img src="../posters/03-55-bochhor-1080.jpg" alt="৫৫ বছরের বিজয় — ওসমান হাদি" />
+        <img src="../posters/07-smorok-stamp-1080.jpg" alt="স্মারক ডাকটিকিট — ওসমান হাদি" />
+        <img src="../posters/05-shroddha-1080.jpg" alt="শ্রদ্ধা: সিনেমা পোস্টার — ওসমান হাদি" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="tribute-strip" id="tribute">
+    <div class="bar"></div>
+    <div>
+      <small>শ্রদ্ধাঞ্জলি</small>
+      <strong>শহীদ শরিফ ওসমান হাদি</strong>
+    </div>
+    <p>শহাদাত: ১৮ ডিসেম্বর ২০২৫ · ইনকিলাব মঞ্চের মুখপাত্র · জুলাই গণঅভ্যুত্থানের অগ্রযাত্রী</p>
+    <p class="q">“দাসত্বই যে জমিনের নিশ্চল নিয়তি, লড়াই-ই সেখানে সর্বোত্তম ইবাদত।”</p>
+  </div>
+</div>
+
+<section id="themes">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>১০টি স্টাইলে <span>বিজয়ের ১০ পোস্টার</span></h2>
+      <p>প্রতিটি পোস্টারে আছে বিজয় দিবসের শুভেচ্ছা, জাতীয় স্মৃতিসৌধ ও পতাকা, সঙ্গে শহীদ ওসমান হাদির প্রতি শ্রদ্ধা — শুধু রঙ, টাইপ ও শিল্পরীতি আলাদা। ছবিতে ক্লিক করলে বড় হয়ে দেখাবে।</p>
+    </div>
+    <div class="grid" id="gallery">
+      <!-- cards injected by script from posters/manifest.json -->
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>এক নজরে <span>সবগুলো</span></h2>
+      <p>কনট্যাক্ট শিটটি ডাউনলোড করে টিমের সঙ্গে, প্রিন্ট শপে বা গ্রাহকের কাছে পাঠিয়ে দিন — এক নজরে দশটি থিম।</p>
+    </div>
+    <div class="contact">
+      <a class="sheet" href="../posters/contact-sheet.jpg" target="_blank" rel="noopener">
+        <img src="../posters/contact-sheet.jpg" alt="১০টি বিজয় দিবস পোস্টারের কনট্যাক্ট শিট" loading="lazy" />
+      </a>
+      <div class="note">
+        <h3>ফাইল তালিকা</h3>
+        <ul>
+          <li><b>১০৮০×১০৮০ (১:১)</b> PNG ও JPG — ফেসবুক/ইনস্টাগ্রাম পোস্টের জন্য (প্রতিটি <code>-1080</code> ফাইল)</li>
+          <li><b>assets/ai/</b> — ১০২৪×১০২৪ মাস্টার আর্টওয়ার্ক (AI-জেনারেটেড)</li>
+          <li><b>contact-sheet.jpg</b> — দশটি পোস্টারের এক পাতার প্রিভিউ</li>
+          <li><b>showcase/SrijonShuvo-BijoyTheme-2026.pptx</b> — ১২ স্লাইডের প্রেজেন্টেশন</li>
+          <li><b>posters/manifest.json</b> — সব ফাইলের তালিকা ও মেটাডেটা</li>
+        </ul>
+        <p style="margin-top:14px"><a href="../posters/contact-sheet.jpg" download>কনট্যাক্ট শিট ডাউনলোড করুন ↓</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="palette">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>প্যালেট ও <span>টাইপোগ্রাফি</span></h2>
+      <p>জাতীয় পতাকার বোতল-সবুজ ও লাল, বাংলার ঐতিহ্যবাহী টাইপ আর এক চিমটি সোনালি — দশটি পোস্টারজুড়ে একই রঙের পরিবার, তাই সবগুলো একসঙ্গে দিলেও এক সেট দেখায়।</p>
+    </div>
+    <div class="meta-grid">
+      <div class="panel">
+        <h3>মূল রঙ</h3>
+        <div class="swatches">
+          <div class="sw" style="background:#006A4E;color:#fff">006A4E</div>
+          <div class="sw" style="background:#F42A41;color:#fff">F42A41</div>
+          <div class="sw" style="background:#04241B;color:#F6EFDF">04241B</div>
+          <div class="sw" style="background:#050F0C;color:#F6EFDF">050F0C</div>
+          <div class="sw" style="background:#D9A441;color:#04241B">D9A441</div>
+          <div class="sw" style="background:#F5E2A8;color:#04241B">F5E2A8</div>
+          <div class="sw" style="background:#F6EFDF;color:#04241B">F6EFDF</div>
+          <div class="sw" style="background:#9ED3BD;color:#04241B">9ED3BD</div>
+        </div>
+        <p style="color:var(--muted);font-size:14px;margin:14px 0 0">পতাকার অনুপাত ১০:৬, লাল বৃত্তের ব্যাসার্ধ দৈর্ঘ্যের এক-পঞ্চমাংশ এবং কেন্দ্র ৯/২০ দূরে — প্রতিটি পোস্টারে এই নিয়ম মানা হয়েছে।</p>
+      </div>
+      <div class="panel">
+        <h3>টাইপফেস</h3>
+        <div class="type-row">
+          <div class="t1">শুভেচ্ছা ও শ্রদ্ধা</div>
+          <small>Atma Bold — শিরোনাম ও স্লোগানের জন্য</small>
+          <div class="t2">মহান বিজয় দিবস ২০২৬</div>
+          <small>Hind Siliguri — মূল বাংলা লেখা</small>
+          <div class="t3">16 DECEMBER 1971 — 2026</div>
+          <small>Bebas Neue — ইংরেজি বছর ও ছোট লেবেল</small>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>স্থায়ী উপাদান</h3>
+        <ul style="margin:0;padding-inline-start:20px;color:rgba(246,239,223,.82);font-size:15px">
+          <li><b>জাতীয় স্মৃতিসৌধ</b> — সাতটি ত্রিভুজাকার ফলকের স্তর</li>
+          <li><b>বাংলাদেশের পতাকা</b> — ঢেউ খেলানো, সঠিক অনুপাতে</li>
+          <li><b>শহীদ শরিফ ওসমান হাদি</b> — চারটি ভিন্ন কৌশলে প্রতিকৃতি</li>
+          <li><b>শাপলা</b>, পাখি, পতাকা-ফিতা ও ৫৫ বছরের স্মারক</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>যেভাবে <span>বানানো হলো</span></h2>
+      <p>ছবি ও তথ্য অনলাইনে দেখে-যাচাই করে, তারপর পুরোটা কোডে আঁকা — যাতে যেকোনো লেখা বা রঙ বদলে আবার এক ক্লিকে সব সাইজে বের করা যায়।</p>
+    </div>
+    <div class="notes">
+      <div class="panel">
+        <h3>অনলাইন গবেষণা ও তথ্যসূত্র</h3>
+        <ul>
+          <li>বিজয় দিবসের প্রচলিত ভিজ্যুয়াল ভাষা — সবুজ-লাল প্যালেট, স্মৃতিসৌধ, পতাকা, শাপলা, সাদা-ক্রিম বাংলা টাইপ, সোনালি আভা (Redy Design, ISHATECH, Dreamstime-এর ১৬ ডিসেম্বর ব্যানার/পোস্টার সংগ্রহ)</li>
+          <li>জাতীয় স্মৃতিসৌধের গঠন: সাতটি ত্রিভুজাকার ফলক, সামনেরটি সবচেয়ে উঁচু ও সরু, পেছনেরগুলো ক্রমশ খাটো ও চওড়া (Banglapedia, The Daily Star)</li>
+          <li>পতাকার সরকারি বর্ণনা: অনুপাত ১০:৬, লাল বৃত্তের ব্যাসার্ধ ১/৫, কেন্দ্র ৯/২০ (Flag of Bangladesh — Wikipedia; বাংলাদেশ পতাকা বিধিমালা, ১৯৭২)</li>
+          <li>শহীদ শরিফ ওসমান হাদি: জন্ম ঝালকাঠির নলছিটি, ঢাকা বিশ্ববিদ্যালয়, ইনকিলাব মঞ্চের মুখপাত্র; ১২ ডিসেম্বর ২০২৫ গুলিবিদ্ধ, ১৮ ডিসেম্বর ২০২৫ সিঙ্গাপুরে মৃত্যু; ২০ ডিসেম্বর ঢাকা বিশ্ববিদ্যালয়ে কাজী নজরুল ইসলামের সমাধির পাশে দাফন (Wikipedia, BBC বাংলা, আল জাজিরা, রয়টার্স)</li>
+          <li>স্মরণীয় উক্তি: “দাসত্বই যে জমিনের নিশ্চল নিয়তি, লড়াই-ই সেখানে সর্বোত্তম ইবাদত।” (সংবাদমাধ্যমে উদ্ধৃত)</li>
+          <li>বাংলাদেশের মানচিত্রের জন্য geoBoundaries (ADM3, CC BY 4.0) — <code>ifahimreza/bangladesh-geojson</code></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>ডিজাইন সিস্টেম ও ফাইল</h3>
+        <ul>
+          <li>ছবি ও বাংলা লেখা তৈরি হয়েছে AI ইমেজ মডেল দিয়ে (<code>assets/ai/</code>), তারপর <code>@napi-rs/canvas</code> দিয়ে ১০৮০-এ এক্সপোর্ট — <code>scripts/build-ai-collection.mjs</code></li>
+          <li>নতুন করে বানাতে: <code>npm install &amp;&amp; npm run build</code> (posters/) → <code>npm run deck</code> (pptx) → <code>npm run serve</code> (গ্যালারি)</li>
+          <li>প্রেজেন্টেশন: <code>node scripts/build-deck.mjs</code> → <code>showcase/SrijonShuvo-BijoyTheme-2026.pptx</code></li>
+          <li>ফন্ট: Google Fonts (OFL) — Baloo Da 2, Hind Siliguri, Noto Serif Bengali, Atma, Tiro Bangla, Anek Bangla, Bebas Neue, Playfair Display, Space Grotesk, Cinzel, Barlow Condensed, DM Mono; লাইসেন্স <code>assets/fonts/licenses/</code>-এ</li>
+          <li>ছবি: ওসমান হাদির সংগৃহীত ছবি থেকে আঁকা ইলাস্ট্রেশন ও প্রতিকৃতি — শ্রদ্ধা ও স্মরণের উদ্দেশ্যে ব্যবহার; বাণিজ্যিক ব্যবহারের আগে ছবির স্বত্ব যাচাই করে নিন</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><strong>রূপসী বাংলা</strong> · সৃজনশূভ — মহান বিজয় দিবস ২০২৬ থিম কালেকশন</div>
+    <div>জয় বাংলা · শহীদ শরিফ ওসমান হাদি ও সব শহীদের প্রতি চির শ্রদ্ধা</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="পোস্টার প্রিভিউ">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="বন্ধ করুন">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="আগের পোস্টার">‹</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="পরের পোস্টার">›</button>
+  <figure>
+    <img id="lbImg" src="" alt="" />
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<script>
+const META = {
+  1: { desc: 'গৌচে-পেইন্টেড সূর্যোদয়: পতাকার লাল সূর্য horizon-এ উদিত, মাঝখানে স্মৃতিসৌধের সাত ফলক, আর সোনালি আলোয় পেছন থেকে আলোকিত হয়ে মাইকে হাদি।', uses: ['হাদি','পতাকা','স্মৃতিসৌধ','সূর্য'], pal: ['#0B3B2C','#145C45','#E8B24C','#E8253B','#F6E7C6'] },
+  2: { desc: 'লিনোকাট/কাঠখোদাই প্রিন্ট: হাতে খোদাই করা শক্ত রেখা ও সীমিত ৪ রঙে আঙুল-তোলা হাদি, মাথার পেছনে লাল সূর্য, উপরে ঝোলানো পতাকা।', uses: ['হাদি','পতাকা','স্মৃতিসৌধ','কাঠখোদাই'], pal: ['#F1E6CE','#0E2A1F','#006A4E','#E8344A','#F0AE3C'] },
+  3: { desc: 'ফ্ল্যাট ভেক্টর টাইপোগ্রাফি: বিশাল “৫৫”-এর ফিতের মতো সবুজ অঙ্কের ভেতর পতাকার লাল বৃত্ত, নিচে স্মৃতিসৌধের সাত ফলক আর সামনে আঙুল-তোলা হাদি।', uses: ['৫৫','হাদি','পতাকা','স্মৃতিসৌধ'], pal: ['#F3EAD5','#006A4E','#F42A41','#0A4A36','#E8B24C'] },
+  4: { desc: 'লেয়ার্ড পেপার-কাট ডায়োরামা: স্মৃতিসৌধ, সোনালি সূর্য, পতাকা-ফিতা, পাখি ও শাপলার পুকুর; মাঝখানে কাগজে কাটা হাদি।', uses: ['হাদি','স্মৃতিসৌধ','পতাকা','শাপলা'], pal: ['#F8EFD9','#0A3B2C','#1C7A55','#F0AE3C','#E8344A'] },
+  5: { desc: 'সিনেমা পোস্টার: গড-রে, মাথার পেছনে সোনালি মণ্ডল ও স্মৃতিসৌধের রেখা, দুই কোণে ওড়ানো পতাকা, নিচে বিশাল “শ্রদ্ধা”।', uses: ['হাদি','পতাকা','স্মৃতিসৌধ','সোনালি'], pal: ['#04140F','#0B3D2E','#E8B24C','#E8203A','#F6EFDF'] },
+  6: { desc: 'পতাকার সবুজ-লালের সমুদ্র: ঢেউখেলানো সবুজের বুকে বিশাল লাল বৃত্তের সামনে ক্রিম সিলুয়েটে আঙুল-তোলা হাদি, দুই পাশে স্মৃতিসৌধ।', uses: ['পতাকা','হাদি','স্মৃতিসৌধ','লাল সূর্য'], pal: ['#006A4E','#073B2B','#F42A41','#F6EFDF','#E8B24C'] },
+  7: { desc: 'স্মারক ডাকটিকিট: খামের কাগজে পারফোরেটেড স্ট্যাম্পে হাদির এনগ্রেভিং প্রতিকৃতি, পেছনে পতাকা, “৫৫” মূল্য, ডাক-ছাপ ও “শ্রদ্ধাঞ্জলি”।', uses: ['হাদি','পতাকা','স্মৃতিসৌধ','ডাকটিকিট'], pal: ['#F3EAD5','#0E2A1F','#006A4E','#E8344A','#C99A3C'] },
+  8: { desc: 'রাতের তারার নিচে নিয়ন লাইন-আর্ট: নিয়ন স্মৃতিসৌধ, নিয়ন পতাকা, চাঁদ আর তারুণ্যের আলোয় জ্বলজ্বল করা হাদির নিয়ন প্রতিকৃতি।', uses: ['হাদি','পতাকা','স্মৃতিসৌধ','নিয়ন'], pal: ['#04100C','#28F0A8','#FF3B55','#FFD166','#F6EFDF'] },
+  9: { desc: 'সুইস/বাউহাউস ফ্ল্যাট জ্যামিতি: বিশাল লাল সূর্যবৃত্ত, সাত সবুজ ত্রিভুজ, বৃত্তাকার পতাকা-ফিতা ও বড় “বিজয়” টাইপোগ্রাফি; নিচে ফ্ল্যাট শেপে হাদি।', uses: ['বিজয়','স্মৃতিসৌধ','পতাকা','হাদি'], pal: ['#F6EFDF','#006A4E','#073B2B','#F42A41','#F0AE3C'] },
+  10: { desc: 'গৌচে ভোরের আকাশ: horizon-এ পতাকার লাল সূর্য ও স্মৃতিসৌধ, বাঁ-পাশে পতাকা হাতে পিঠ ফিরিয়ে দাঁড়ানো হাদি — এক উষ্ণ আলোর দিকে।', uses: ['হাদি','পতাকা','স্মৃতিসৌধ','সূর্য'], pal: ['#0B3B34','#145C4E','#F2B84B','#F7D9A0','#E8253B'] },
+};
+const CARDS = [
+  {
+    "idx": 1,
+    "no": "০১",
+    "slug": "01-shonar-alo",
+    "name": "বিজয়ের ভোর",
+    "nameEn": "Golden Dawn",
+    "png": "../posters/01-shonar-alo-1080.png",
+    "jpg": "../posters/01-shonar-alo-1080.jpg"
+  },
+  {
+    "idx": 2,
+    "no": "০২",
+    "slug": "02-lino-woodcut",
+    "name": "জয় বাংলা: কাঠখোদাই",
+    "nameEn": "Linocut “Joy Bangla”",
+    "png": "../posters/02-lino-woodcut-1080.png",
+    "jpg": "../posters/02-lino-woodcut-1080.jpg"
+  },
+  {
+    "idx": 3,
+    "no": "০৩",
+    "slug": "03-55-bochhor",
+    "name": "৫৫ বছরের বিজয়",
+    "nameEn": "55 — Years of Victory",
+    "png": "../posters/03-55-bochhor-1080.png",
+    "jpg": "../posters/03-55-bochhor-1080.jpg"
+  },
+  {
+    "idx": 4,
+    "no": "০৪",
+    "slug": "04-papercut",
+    "name": "বিজয়ের ৫৫ বছর: কাগজ-কাট",
+    "nameEn": "Paper-cut Diorama",
+    "png": "../posters/04-papercut-1080.png",
+    "jpg": "../posters/04-papercut-1080.jpg"
+  },
+  {
+    "idx": 5,
+    "no": "০৫",
+    "slug": "05-shroddha",
+    "name": "শ্রদ্ধা",
+    "nameEn": "Cinematic Tribute",
+    "png": "../posters/05-shroddha-1080.png",
+    "jpg": "../posters/05-shroddha-1080.jpg"
+  },
+  {
+    "idx": 6,
+    "no": "০৬",
+    "slug": "06-bijoyer-potaka",
+    "name": "বিজয়ের পতাকা",
+    "nameEn": "Ocean of Flags",
+    "png": "../posters/06-bijoyer-potaka-1080.png",
+    "jpg": "../posters/06-bijoyer-potaka-1080.jpg"
+  },
+  {
+    "idx": 7,
+    "no": "০৭",
+    "slug": "07-smorok-stamp",
+    "name": "স্মারক ডাকটিকিট",
+    "nameEn": "Memorial Stamp",
+    "png": "../posters/07-smorok-stamp-1080.png",
+    "jpg": "../posters/07-smorok-stamp-1080.jpg"
+  },
+  {
+    "idx": 8,
+    "no": "০৮",
+    "slug": "08-tarunye-alo",
+    "name": "তারুণ্যের আলো",
+    "nameEn": "Neon of Youth",
+    "png": "../posters/08-tarunye-alo-1080.png",
+    "jpg": "../posters/08-tarunye-alo-1080.jpg"
+  },
+  {
+    "idx": 9,
+    "no": "০৯",
+    "slug": "09-bijoy-geometric",
+    "name": "বিজয়: জ্যামিতিক",
+    "nameEn": "Geometric ’71–’26",
+    "png": "../posters/09-bijoy-geometric-1080.png",
+    "jpg": "../posters/09-bijoy-geometric-1080.jpg"
+  },
+  {
+    "idx": 10,
+    "no": "১০",
+    "slug": "10-ek-ushat-alo",
+    "name": "এক উষ্ণ আলো",
+    "nameEn": "One Warm Light",
+    "png": "../posters/10-ek-ushat-alo-1080.png",
+    "jpg": "../posters/10-ek-ushat-alo-1080.jpg"
+  }
+];
+const gallery = document.getElementById('gallery');
+CARDS.forEach((p, idx) => {
+  const m = META[p.idx] || { desc: '', uses: [], pal: [] };
+  const el = document.createElement('article');
+  el.className = 'card';
+  el.innerHTML = `
+    <a class="shot" href="${p.png}" data-idx="${idx}" aria-label="${p.name} বড় করে দেখুন">
+      <span class="no">${p.no}</span>
+      <img src="${p.jpg}" alt="${p.name} — মহান বিজয় দিবস ২০২৬ পোস্টার" loading="lazy" />
+      <span class="zoom"><span>বড় করে দেখুন</span></span>
+    </a>
+    <div class="card-body">
+      <h3>${p.name}</h3>
+      <div class="en">${p.nameEn}</div>
+      <p>${m.desc}</p>
+      <div class="chips">${m.uses.map((u) => `<span class="chip">${u}</span>`).join('')}</div>
+      <div class="palette">${m.pal.map((c) => `<i style="background:${c}" title="${c}"></i>`).join('')}</div>
+      <div class="dl">
+        <a class="primary" href="${p.png}" download>PNG ১০৮০ ↓</a>
+        <a href="${p.jpg}" download>JPG ↓</a>
+      </div>
+    </div>`;
+  gallery.appendChild(el);
+});
+
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+const lbCount = document.getElementById('lbCount');
+let cur = 0;
+function openLb(i) {
+  cur = (i + CARDS.length) % CARDS.length;
+  const p = CARDS[cur];
+  lbImg.src = p.png;
+  lbImg.alt = p.name + ' — মহান বিজয় দিবস ২০২৬ পোস্টার';
+  lbCap.innerHTML = `<span>${p.no} · ${p.name}</span> <a href="${p.png}" download>PNG ↓</a>`;
+  lbCount.textContent = `${cur + 1} / ${CARDS.length}`;
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  document.getElementById('lbClose').focus();
+}
+function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+gallery.querySelectorAll('a.shot').forEach((a) => {
+  a.addEventListener('click', (e) => { e.preventDefault(); openLb(+a.dataset.idx); });
+});
+document.getElementById('lbClose').addEventListener('click', closeLb);
+document.getElementById('lbPrev').addEventListener('click', () => openLb(cur - 1));
+document.getElementById('lbNext').addEventListener('click', () => openLb(cur + 1));
+lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+window.addEventListener('keydown', (e) => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb();
+  if (e.key === 'ArrowLeft') openLb(cur - 1);
+  if (e.key === 'ArrowRight') openLb(cur + 1);
+});
+</script>
+</body>
+</html>
