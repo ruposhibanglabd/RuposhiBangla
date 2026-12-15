@@ -1,0 +1,14 @@
+{
+  "name": "ruposhi-bangla-victory-posters",
+  "version": "1.0.0",
+  "private": true,
+  "description": "মহান বিজয় দিবস ২০২৬ — শহীদ শরিফ ওসমান হাদি ও বাংলাদেশের পতাকা মিলিয়ে ১০টি ইলাস্ট্রেটেড পোস্টার (canvas-rendered)",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.80"
+  }
+}

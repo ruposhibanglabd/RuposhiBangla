@@ -1,0 +1,18 @@
+{
+  "project": "রূপসী বাংলা — মহান বিজয় দিবস ২০২৬",
+  "occasion": "মহান বিজয় দিবস (১৬ ডিসেম্বর ২০২৬) — বিজয়ের ৫৫ বছর",
+  "tribute": "শহীদ শরিফ ওসমান হাদি (শহাদাত: ১৮ ডিসেম্বর ২০২৫)",
+  "sizes": { "primary": "1080x1080", "hiRes": "2160x2160", "jpg": "quality 90" },
+  "posters": [
+    { "no": "০১", "slug": "01-shonali-suborno", "name": "সোনালি সূর্যোদয়", "nameEn": "Golden-Hour Dawn", "png": "posters/01-shonali-suborno-1080.png", "jpg": "posters/01-shonali-suborno-1080.jpg", "hiRes": "posters/01-shonali-suborno-2160.jpg" },
+    { "no": "০২", "slug": "02-ink-woodcut", "name": "কালি ও কাঠখোদাই", "nameEn": "Ink & Woodcut", "png": "posters/02-ink-woodcut-1080.png", "jpg": "posters/02-ink-woodcut-1080.jpg", "hiRes": "posters/02-ink-woodcut-2160.jpg" },
+    { "no": "০৩", "slug": "03-risograph", "name": "রাইসোগ্রাফ হাফটোন", "nameEn": "Risograph Halftone", "png": "posters/03-risograph-1080.png", "jpg": "posters/03-risograph-1080.jpg", "hiRes": "posters/03-risograph-2160.jpg" },
+    { "no": "০৪", "slug": "04-papercut", "name": "কাগজ-কাট সূর্যোদয়", "nameEn": "Layered Paper-cut", "png": "posters/04-papercut-1080.png", "jpg": "posters/04-papercut-1080.jpg", "hiRes": "posters/04-papercut-2160.jpg" },
+    { "no": "০৫", "slug": "05-constructivist", "name": "বিপ্লবের লাল পোস্টার", "nameEn": "Constructivist Red", "png": "posters/05-constructivist-1080.png", "jpg": "posters/05-constructivist-1080.jpg", "hiRes": "posters/05-constructivist-2160.jpg" },
+    { "no": "০৬", "slug": "06-emerald-luxe", "name": "পান্না সবুজ গৌরব", "nameEn": "Emerald Luxe Gold", "png": "posters/06-emerald-luxe-1080.png", "jpg": "posters/06-emerald-luxe-1080.jpg", "hiRes": "posters/06-emerald-luxe-2160.jpg" },
+    { "no": "০৭", "slug": "07-editorial-noir", "name": "ম্যাগাজিন নואר", "nameEn": "Editorial Noir", "png": "posters/07-editorial-noir-1080.png", "jpg": "posters/07-editorial-noir-1080.jpg", "hiRes": "posters/07-editorial-noir-2160.jpg" },
+    { "no": "০৮", "slug": "08-calligraphy-letter", "name": "চিঠি: প্রিয় বিজয়", "nameEn": "Calligraphy Letter", "png": "posters/08-calligraphy-letter-1080.png", "jpg": "posters/08-calligraphy-letter-1080.jpg", "hiRes": "posters/08-calligraphy-letter-2160.jpg" },
+    { "no": "০৯", "slug": "09-neon-night", "name": "বিজয়ের রাত: নিয়ন", "nameEn": "Neon Line-Art Night", "png": "posters/09-neon-night-1080.png", "jpg": "posters/09-neon-night-1080.jpg", "hiRes": "posters/09-neon-night-2160.jpg" },
+    { "no": "১০", "slug": "10-tribute-film", "name": "শ্রদ্ধা: সিনেমা পোস্টার", "nameEn": "Cinematic Tribute Poster", "png": "posters/10-tribute-film-1080.png", "jpg": "posters/10-tribute-film-1080.jpg", "hiRes": "posters/10-tribute-film-2160.jpg" }
+  ]
+}
